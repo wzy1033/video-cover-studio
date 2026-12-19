@@ -1,0 +1,13 @@
+interface:
+  display_name: 系列视频封面设计
+  short_description: 用旧封面、文案、字幕或标题制作横版与抖音竖版封面，支持三款边框
+  default_prompt: 用 $video-cover-studio 根据我的素材设计系列封面，默认横版，选抖音时制作 3:4 竖版。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
